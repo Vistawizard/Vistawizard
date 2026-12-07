@@ -1,4 +1,4 @@
-### Hi, I'm Rayan
+### Hi there
 
 Cybersecurity apprentice in Paris: DevSecOps, governance and AI. Engineering student at EPITA.
 
